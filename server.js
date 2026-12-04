@@ -24,7 +24,7 @@ session({
 
 var MongoClient = require('mongodb').MongoClient;
 //var url = "mongodb://localhost:27017/";
-var url = "mongodb+srv://harshjaa892:speeddemonking@cluster0.2qjiqt3.mongodb.net/"
+var url = MONGO_URI
 
 const bodyParser = require('body-parser');
 let bookingAvailable=true;
